@@ -1,4 +1,5 @@
-Hystrix Dash Board for Node Js:
+Crate Hystrix Dash Board for Node Js Project if you use Hystrix Command:
+
 For hapi server:
 ```
 'use strict'
